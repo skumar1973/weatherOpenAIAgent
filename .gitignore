@@ -1,0 +1,36 @@
+# Node.js dependencies
+node_modules/
+/dist/
+/build/
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.sample
+
+# OpenAI agent specific files
+# Add files related to your OpenAI agent that should not be committed.
+# Examples might include:
+# - Caches for vector stores
+# - Temporary agent state files
+# - Saved memory files, like for LangChain
+# - Credentials or keys that aren't in .env but were created elsewhere
+
+# OS generated files
+.DS_Store
+.vscode/
+
+# Package files
+*.tgz
+.npm/
+.eslintcache
